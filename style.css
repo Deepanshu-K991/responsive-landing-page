@@ -1,0 +1,5 @@
+/* Custom styles for hero background */
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('https://images.unsplash.com/photo-1601987077610-6fae4a3b7fa5?auto=format&fit=crop&w=1470&q=80') no-repeat center center/cover;
+}
