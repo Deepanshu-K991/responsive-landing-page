@@ -16,6 +16,10 @@ A sleek, responsive landing page for a fictional movie-streaming service called 
 1. Clone the repository:  git clone https://github.com/Deepanshu-K991/responsive-landing-page.git
 2. Open `index.html` in any browser (no build tools required) or serve it locally for live reload
 
+## 🌐 Live Demo  
+Deploy on GitHub Pages, Netlify, Vercel, or any static host, then update the link below:  
+**Live URL:** <https://responsive-landing-page-roan-pi.vercel.app/>  
+
 ## 📜 License  
 Released under the **MIT License**. See `LICENSE` for details.  
 
